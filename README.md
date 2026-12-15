@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Centralized Procurement Management System
 
 An enterprise-grade, multi-role procurement workflow platform designed for engineering and corporate procurement operations. The platform connects **Customers**, **Shopkeepers**, **Vendors**, **Warehouse Staff**, **Finance Officers**, and **Admins** through a single centralized PostgreSQL relational database.
@@ -229,3 +230,6 @@ Normalized relational architecture with 16 primary tables:
    - `JWT_SECRET` = A strong secret string
    - `NODE_ENV` = `production`
 6. Deploy.
+=======
+# abcd
+>>>>>>> 3c6dd16440f6c1bddc048419e1c95090f9cbb1d2
