@@ -146,7 +146,7 @@ export class IntegrityAndReconciliationEngine {
 
     const rec = recRes.rows[0];
 
-    // BLOCK PAYMENT ON MISMATCH
+    // BLOCK PAYMENT ON MISMATCH and only allow if reconciliation is matched and approved
     if (!rec.is_matched || rec.status !== 'Approved') {
       const err = new Error(
         `PAYMENT BLOCKED: Three-way reconciliation failed. Discrepancies exist: ${rec.discrepancy_details}`
